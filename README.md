@@ -1,3 +1,6 @@
+<p align="center">
+  <img src="outputs/forecast_comparison_plots.png" alt="Malawi Inflation Forecasting – Model Comparison" width="900">
+</p>
 # Malawi Inflation Forecasting Lab
 
 A  project comparing four ways of forecasting Malawi's monthly inflation one month ahead:
