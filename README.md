@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="outputs/forecast_comparison_plots.png" alt="Malawi Inflation Forecasting – Model Comparison" width="900">
+  <img src="outputs/rmse_comparison_chart.png" alt="Malawi Inflation Forecasting – Model Comparison" width="900">
 </p>
 # Malawi Inflation Forecasting Lab
 
