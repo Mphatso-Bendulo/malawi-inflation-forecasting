@@ -10,6 +10,7 @@
 [![Data Source](https://shields.io)](https://afriquant-app.vercel.app/)
 
 
+
 A learning project that systematically compares four approaches to forecasting **Malawi’s monthly inflation** one month ahead.
 
 | Model              | Approach                                                                 |
