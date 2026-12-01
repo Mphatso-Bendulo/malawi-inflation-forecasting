@@ -7,7 +7,7 @@
 [![Python](https://img.shields.io/badge/Python-3.9%2B-blue?logo=python&logoColor=white)](https://www.python.org/)
 [![Jupyter](https://img.shields.io/badge/Jupyter-Notebook-F37626?logo=jupyter&logoColor=white)](https://jupyter.org/)
 [![Models](https://img.shields.io/badge/Models-SARIMA%20%7C%20XGBoost%20%7C%20Hybrid-2ea44f)](#results)
-[![Data Source] [AfriQuant](https://afriquant-app.vercel.app/)
+[![Data Source](https://afriquant-app.vercel.app/)
 
 A learning project that systematically compares four approaches to forecasting **Malawi’s monthly inflation** one month ahead.
 
