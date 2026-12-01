@@ -9,8 +9,6 @@
 [![Models](https://img.shields.io/badge/Models-SARIMA%20%7C%20XGBoost%20%7C%20Hybrid-2ea44f)](#results)
 [![Data Source](https://shields.io)](https://afriquant-app.vercel.app/)
 
-
-
 A learning project that systematically compares four approaches to forecasting **Malawi’s monthly inflation** one month ahead.
 
 | Model              | Approach                                                                 |
