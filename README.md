@@ -59,6 +59,8 @@ source .venv/bin/activate
 
 # Install dependencies
 pip install -r requirements.txt
+python -m ipykernel install --user --name malawi-inflation --display-name "Python (malawi-inflation)"
+pytest
 ```
 
 **Required packages:**
@@ -83,6 +85,8 @@ Open `notebooks/01_data.ipynb` and run all cells in order:
 | **7** | XGBoost forecasts |
 | **8** | Hybrid (SARIMA + residual XGBoost) forecasts |
 | **9** | Model comparison, metrics table and charts |
+
+`prepare_data.py` does the same job as cell 3 from the command line (`python prepare_data.py`). It also prints duplicate rows, missing values per indicator and the years where a CPI rebase was flagged. Paths are resolved relative to the repository, so it can be run from another working directory.
 
 You can also run the data preparation step from the command line:
 
